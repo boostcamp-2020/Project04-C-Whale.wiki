@@ -12,7 +12,7 @@
 📱S061 최철웅
 
 ## 💪 팀 Rule
-- [그라운드 룰](-----)
+- [그라운드 룰](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Ground-Rules)
 
 ## 📅 오프라인 회의록
 
