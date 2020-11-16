@@ -1,6 +1,6 @@
 ### Documents 📄
 * [DB 명세서]()
-* [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-17/wiki/Ground-Rule)
+* [Ground Rules]()
 * [API documents]()
 
 ### 데일리 스크럼 🍕
