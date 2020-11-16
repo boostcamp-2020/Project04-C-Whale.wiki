@@ -1,6 +1,6 @@
 ### Documents 📄
 * [DB 명세서]()
-* [Ground Rules]()
+* [Ground Rules](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Ground-Rules)
 * [API documents]()
 
 ### 데일리 스크럼 🍕
