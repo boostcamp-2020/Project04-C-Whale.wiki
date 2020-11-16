@@ -1,15 +1,11 @@
 # 🥳 Welcome to Whale-C 🥳
 
 ## 🕹 팀 소개 
-🖥J044 김성환
+|                            🕸 Web                             |                            🕸 Web                             |                            🕸 Web                             |                            🍎 iOS                             |                            🍎 iOS                             |
+| :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
+| [![Avatar](https://avatars2.githubusercontent.com/u/59331444?s=400&v=4)J044_김성환](https://github.com/shkilo) | ![Avatar](https://avatars0.githubusercontent.com/u/26531678?s=460&u=9639d66e99c696fba8eb3843f0bdb2dd298c818a&v=4)[J090_박진영](https://github.com/Zinyon) | [![Avatar](https://avatars0.githubusercontent.com/u/40550453?s=400&u=828ee03204967e5a1186f27fb72d1b2afb35e56f&v=4)J091_박진영](https://github.com/pjy0416) | [![img](https://avatars1.githubusercontent.com/u/18397630?s=400&v=4)S038_이상윤](https://github.com/SANGYOONLEE) | [![Avatar](https://avatars2.githubusercontent.com/u/23303023?s=400&u=8a0c3a22e6ea9035b4b42e534b2f59ecd1f3e426&v=4)S061_최철웅](https://github.com/chelwoong) |
+|                                                              |          안녕하세요                                                    |                                                              |                                                              |                                                              |
 
-🖥J090 박진영
-
-🖥J091 박진영
-
-📱S038 이상윤
-
-📱S061 최철웅
 
 ## 💪 팀 Rule
 - [그라운드 룰](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Ground-Rules)
