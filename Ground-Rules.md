@@ -10,8 +10,6 @@
 
 
 ## 컨벤션
-- Git
-
 
 ### 커밋컨벤션
 
@@ -38,4 +36,25 @@
     본문은 "어떻게" 보다 "무엇을", "왜"를 설명한다.
     본문에 여러줄의 메시지를 작성할 땐 "-"로 구분
 
+### PR 
+- 이슈 하나당 PR 하나를 남긴다.
+    - Fix는 커밋으로 추가
+- 코드 리뷰를 코멘트로 남기기
+- approval 신청. 거절 당할 수 있음
+- title: {issue#N.title} 구현 완료
+- content:
 
+
+### Web
+- 국룰 airbnb
+- 변수명은 길어도 무방(Camel case)
+- 파일명이 의미가 두 개 이상 이어질 때, dash(`-`)로 구분
+- 트러블슈팅 (디버깅 문서화)
+    - 디버깅에 2시간 이상 걸릴시 문서화
+- promise then X, async await O
+- export시 먼저 변수 선언 후 export
+- class vs function
+- arrow function
+- error 미들웨어로 처리 (custom)
+
+```
