@@ -8,7 +8,7 @@
 * [API documents]()
 
 ### 데일리 스크럼 🍕
-* [1주차]()
+* [1주차](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC---1%EC%A3%BC%EC%B0%A8)
 
 ### 피어세션 👨‍👦‍👦
 * [1주차 피어세션]()
