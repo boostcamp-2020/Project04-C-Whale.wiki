@@ -52,7 +52,7 @@
 ---------------------------------------
 
 ### Ground Rule
- [📐 Common]()
+ [📐 Common](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Ground-Rules---common)
 
  [🕸 Web]()
 
