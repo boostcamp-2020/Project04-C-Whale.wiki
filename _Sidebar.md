@@ -67,7 +67,8 @@
 
 [⚙️ DB 명세서](https://www.erdcloud.com/d/peZuyZfpSWP3HrYxh)
 
-[📄 API Documents]()
+[📄 API Documents](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/API-Documents)
+
 <details>
     <summary>🕹 기술 공유</summary>
 </details>
