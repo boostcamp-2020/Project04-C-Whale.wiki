@@ -5,7 +5,7 @@
  [🍎 iOS](https://docs.google.com/spreadsheets/d/12ZqJbL0UhTdVH2FqpjqCzbunYzUg2QyLpx30rjz6T7Y/edit#gid=336470392)
 
 
-
+------------------------------------------------------------------------------------------------------------
 ### Progress
 <details>
     <summary> 🗣 Daily Scrum </summary>
@@ -34,9 +34,38 @@
 - [Week 3]()
 </details>
 
-### Documents 📄
-* [Web 기획서](https://docs.google.com/presentation/d/1TJlCLFvrsmgS0QGRNYfjvJIuQG5WdjccmZ_hFBwSYX0/edit#slide=id.gac1437662e_0_0)
-* [iOS 기획서](https://docs.google.com/presentation/d/1SKAsbqOwBOxV3_Sk6KH-YPnhxEfoJz9RlNhMQplhcvI/edit)
-* [DB 명세서]()
-* [Ground Rules](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Ground-Rules)
-* [API documents]()
+------------------------------------------------------------------------------------------------------------
+
+### TroubleShooting
+<details>
+    <summary>🌄 Frontend</summary>
+</details>
+<details>
+    <summary>⚙️ Backend</summary>
+</details>
+<details>
+    <summary>🍎 iOS</summary>
+</details>
+
+---------------------------------------
+
+### Ground Rule
+ [📐 Common]()
+
+ [🕸 Web]()
+
+ [🍎 iOS]()
+
+---------------------------------------
+
+### ETC
+[🕸 Web 기획서](https://docs.google.com/presentation/d/1TJlCLFvrsmgS0QGRNYfjvJIuQG5WdjccmZ_hFBwSYX0/edit#slide=id.gac1437662e_0_0)
+
+[🍎iOS 기획서](https://docs.google.com/presentation/d/1SKAsbqOwBOxV3_Sk6KH-YPnhxEfoJz9RlNhMQplhcvI/edit)
+
+[⚙️ DB 명세서]()
+
+[📄 API Documents]()
+<details>
+    <summary>🕹 기술 공유</summary>
+</details>
