@@ -1,3 +1,35 @@
+### Task CRUD
+| Method | url                                      | description                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| GET    | /api/task/:taskId | task 개별 조회 |
+| POST    | api/task | task 생성 |
+| PATCH   | api/task/:taskId | task 수정 | 
+| DELETE | api/task/:taskId | task 삭제 |
+
+### Alarm CRUD
+| Method | url                                      | description                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| POST  | /api/task/:taskId/alarm | 개별 task 알람 추가 |
+| PUT  | /api/task/:taskId/alarm | 개별 task 알람 변경 |
+| DELETE  | /api/task/:taskId/alarm | 개별 task 알람 삭제 |
+
+### Comment CUD
+| Method | URL                                      | Description                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| GET | /api/task/:taskId/comment | task에 달린 모든 comment 조회 |
+| POST | /api/task/:taskId/comment | task에 comment 생성 |
+| PUT | /api/task/:taskId/comment/:commentId | task에 달린 comment 수정 |
+| DELETE | /api/task/:taskId/comment/:commentId | task에 달린 comment 삭제 |
+
+### Bookmark CRUD
+| Method | URL                                      | Description                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| GET | /api/task/:taskId/bookmark | bookmark 전체 조회 |
+| POST | /api/task/:taskId/bookmark | bookmark 생성 |
+| PUT | /api/task/:taskId/bookmark/:bookmarkId | bookmark 수정 |
+| DELETE | /api/task/:taskId/bookmark/:bookmarkId | bookmark 삭제 |
+
+
 ## Task GET API
 URL
 ```
