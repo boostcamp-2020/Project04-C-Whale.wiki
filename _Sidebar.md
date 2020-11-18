@@ -10,7 +10,9 @@
 <details>
     <summary> 🗣 Daily Scrum </summary>
 
-- [Week 1](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC---1%EC%A3%BC%EC%B0%A8)
+- [Week 1](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Daily-Scrum-week1)
+- [Week 2]()
+- [Week 3]()
 </details>
 <details>
     <summary>🧑🏻‍💻 회의록</summary>
