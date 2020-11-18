@@ -65,7 +65,7 @@
 
 [🍎iOS 기획서](https://docs.google.com/presentation/d/1SKAsbqOwBOxV3_Sk6KH-YPnhxEfoJz9RlNhMQplhcvI/edit)
 
-[⚙️ DB 명세서]()
+[⚙️ DB 명세서](https://www.erdcloud.com/d/peZuyZfpSWP3HrYxh)
 
 [📄 API Documents]()
 <details>
