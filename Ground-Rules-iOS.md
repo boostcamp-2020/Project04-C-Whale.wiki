@@ -8,3 +8,4 @@
   - 공동 Notion에 기록하고 이후 위키에 추가한다
 - 함께 논의한 `// MARK` 등을 활용하여 코드 가독성을 높인다
 - Naming이나 Convention규칙은 [swift api design guideline](https://swift.org/documentation/api-design-guidelines/)을 따른다.
+- 할고래DO는 [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)를 준수한다
