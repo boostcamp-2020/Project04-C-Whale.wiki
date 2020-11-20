@@ -201,3 +201,62 @@ close, resolve #이슈번호
 * sequelize DataTypes : Number
   * Number는 추상클래스. INTEGER, FLOAT,DOUBLE 등으로 선언해줘야 한다
 </details>
+
+<details>
+    <summary>2020-11-20</summary>
+
+### 성환
+#### 어제 한 일
+- express 환경 설정
+- db 구축
+- eslint & prettier 설정
+- module alias eslint 문제 해결
+- sequelize seed 설정
+#### 오늘 목표
+- 마무리
+
+### J090 진영
+#### 어제 한 일
+- express 환경 설정
+- eslint & prettier 설정
+- sequelize ORM과 mySQL DB 연동
+- 이슈 정리
+
+#### 오늘 목표
+- 에러 디버깅
+- 회고
+
+### J091 진영
+#### 어제 한 일
+- express 환경 설정
+- eslint & prettier 설정 및 문제 해결
+- sequelize를 통해 DB 구축 및 연결
+- jest & supertest 를 통해 api test 셋팅
+
+#### 오늘 목표
+- test 실행 시 발생하는 sequelize 연결 문제 해결
+- 환경 설정 마무리
+
+### S061 철웅
+#### 어제 한 일
+- Drag and Drop 학습
+    - Diffable에서 reorder, subItem으로 추가까지 성공
+    - apply과정에서 매끄럽지 못한 부분이 있어서 수정 필요
+
+#### 오늘 목표
+- apply 문제 수정
+- 단순 reorder 와 subItem 추가 로직 구현
+
+
+### S038 상윤
+#### 어제 한일
+- Drag and Drop 시 destination의 이슈확인 및 정리
+- TodoItem 구조 기본 구현
+#### 오늘 목표
+- Drag 시 dropSessionDidUpdate에서 함수를 따로 생성
+    - 해당 cell의 라인 생성
+    - 사용자의 가로축 location을 계산해 넣어지는 위치의 라인 생성
+    - 넣어지는 자리는[0,1]이라면 실제 값의 [0,1]에 줄이 생기는 이슈 해결하기
+- data source 구현
+
+</details>
