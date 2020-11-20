@@ -5,7 +5,7 @@
   - 이슈가 생기면 문제 상황을 먼저 기록한다
   - 해결 과정을 최대한 자세히 기록하고 결론을 간결하게 적는다
   - 가능하면 스크린샷이나 코드를 짧게 기록한다
-  - 공동 [Notion](https://www.notion.so/woongss/D-f1d2563621db4baaaf820c61ceeb28d5)에 기록하고 이후 위키에 추가한다
+  - 공동 [Notion](https://www.notion.so/woongss/D-f1d2563621db4baaaf820c61ceeb28d5)(피드백은 ♥️입니다 🙌)에 기록하고 이후 위키에 추가한다
 - 함께 논의한 `// MARK` 등을 활용하여 코드 가독성을 높인다
 - Naming이나 Convention규칙은 [swift api design guideline](https://swift.org/documentation/api-design-guidelines/)을 따른다.
 - 할고래DO는 [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)를 준수한다
