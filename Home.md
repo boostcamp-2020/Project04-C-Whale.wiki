@@ -21,7 +21,7 @@
 ## 💪 팀 Rule
 - [그라운드 룰](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Ground-Rules---common)
 - [Web](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Ground-Rules---Web)
-- [iOS]()
+- [iOS](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Ground-Rules-iOS)
 
 ## 📅 오프라인 회의록
 
