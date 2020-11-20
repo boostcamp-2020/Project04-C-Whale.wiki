@@ -63,7 +63,7 @@
 ### ETC
 [🕸 Web 기획서](https://docs.google.com/presentation/d/1TJlCLFvrsmgS0QGRNYfjvJIuQG5WdjccmZ_hFBwSYX0/edit#slide=id.gac1437662e_0_0)
 
-[🍎iOS 기획서](https://docs.google.com/presentation/d/1SKAsbqOwBOxV3_Sk6KH-YPnhxEfoJz9RlNhMQplhcvI/edit)
+[🍎 iOS 기획서](https://docs.google.com/presentation/d/1SKAsbqOwBOxV3_Sk6KH-YPnhxEfoJz9RlNhMQplhcvI/edit)
 
 [⚙️ DB 명세서](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/ERD)
 
