@@ -1,4 +1,4 @@
-# 🥳 Welcome to Whale-C 🥳
+# 🥳 Welcome to 할고래DO 🥳
 
 ## 🕹 팀 소개 
 |                            🕸 Web                             |                            🕸 Web                             |                            🕸 Web                             |                            🍎 iOS                             |                            🍎 iOS                             |
