@@ -56,7 +56,7 @@
 
  [🕸 Web](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Ground-Rules---Web)
 
- [🍎 iOS]()
+ [🍎 iOS](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Ground-Rules-iOS)
 
 ---------------------------------------
 
