@@ -13,7 +13,7 @@
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/javascript-ES6+-yellow?logo=javascript">
-  <img src="https://img.shields.io/badge/node.js-v12.19.30-green?logo=node.js">
+  <img src="https://img.shields.io/badge/node.js-v14.15.0-green?logo=node.js">
   <img src="https://img.shields.io/badge/vue-2.6.11-9cf?logo=vue.js">
   <img src="https://img.shields.io/badge/mysql-v5.7.32-blue?logo=mysql" />
 </p>
