@@ -49,7 +49,7 @@ headers:{
 | PUT  | /api/task/:taskId/alarm | 개별 task 알람 변경 |
 | DELETE  | /api/task/:taskId/alarm | 개별 task 알람 삭제 |
 
-### Comment CUD
+### Comment CRUD
 | Method | URL                                      | Description                       |
 | ------ | ----------------------------------------- | ------------------------------- |
 | GET | /api/task/:taskId/comment | task에 달린 모든 comment 조회 |
