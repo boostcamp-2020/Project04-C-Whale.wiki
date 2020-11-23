@@ -11,7 +11,7 @@
     <summary> 🗣 Daily Scrum </summary>
 
 - [Week 1](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Daily-Scrum-week1)
-- [Week 2]()
+- [Week 2](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Daily-Scrum-week2)
 - [Week 3]()
 </details>
 <details>
