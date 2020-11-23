@@ -29,7 +29,7 @@
 - [Week 3]()
 </details>
 <details>
-    <summary>🤼 피어세션</summary>
+    <summary>✍ 개발일지</summary>
 
 - [Week 1]()
 - [Week 2]()
