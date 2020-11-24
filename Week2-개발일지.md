@@ -13,6 +13,10 @@
 
 * Sequlieze Mock 으로 Test 환경 세팅 성공!
  => 기술 공유 합시다
+
+* iOS 드디어 본격 개발에 들어가다. 🔥
+  * diffable 만만치 않다.. custom 지옥에 빠져 허우적..
+
 </details>
 
 <details>
