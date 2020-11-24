@@ -55,6 +55,8 @@
 단점
 
 * mock DB를 쓰려고 했으나 문서가 부족하고 다뤄줘야 할 변수들이 너무 많아서 포기..
+   * sequelize-mock은 faceInstance를 만들어서, 실제 sequelize method를 사용할 수 있지만, 저장되지는 않는다.
+   * 따라서, 모든 테스트마다 결과를 반환해줄 queueResult에 저장해줘야 하는데, 앞으로 개발할 api들에 쓰이는 instance마다 생성할 수 없다고 판단함
 * 세팅에 시간이 많이 걸린다.
 * 단순히 received와 expect를 비교해주기 때문에 에러가 났을 때 어떤 에러인지 바로 알기 어렵다. 결국 ``console.log``로 에러를 찍어서 봐야 한다는 불편함.
 
