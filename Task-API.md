@@ -2,9 +2,9 @@
 | Method | url                                      | description                       |
 | ------ | ----------------------------------------- | ------------------------------- |
 | GET    | /api/task/:taskId | task 개별 조회 |
-| POST    | api/task | task 생성 |
-| PATCH   | api/task/:taskId | task 수정 | 
-| DELETE | api/task/:taskId | task 삭제 |
+| POST    | /api/task | task 생성 |
+| PATCH   | /api/task/:taskId | task 수정 | 
+| DELETE | /api/task/:taskId | task 삭제 |
 
 ### Alarm CRUD
 | Method | url                                      | description                       |
@@ -42,7 +42,7 @@ Response
     title: '작업1',
     labels: [{id: 1, title: 'FE'},],
     priority: {id: 1, title: '우선순위1'},
-    alarm: { ... },
+    alarm: {...},
     dueDate: '2020-11-18',
     createdAt: '2020-11-18T07:12:41.000Z',
     updatedAt: '2020-11-18T07:12:41.000Z'
@@ -63,9 +63,10 @@ Request
     projectId: 1,
     labelIdList: [1,2,3],
     priorityId: 1,
-    alarm: {...},
+    alarmId: 1,
     dueDate: '2020-11-18',
-    parentId: 3
+    parentId: 3,
+    position: 1
 }
 ```
 
