@@ -14,3 +14,49 @@
 * Sequlieze Mock 으로 Test 환경 세팅 성공!
  => 기술 공유 합시다
 </details>
+
+<details>
+    <summary>2020-11-24</summary>
+
+--------------------------
+**Vue js CSS Library 선택**
+
+* Bootstrap-Vue : 반응형 웹 만들 때 좋다. 
+* Vue Material : 구글에서 만듬. 깔끔
+* **Vuetify :** Material Design 기반 
+* Quasar : Material Design, IOS 테마 둘다 지원 . 
+
+=> Vuetify, Quasar 둘 중에 하나 생각. Quasar는 조금 어려워보이고 오버스펙같으므로 일단 Vuetify
+
+
+
+**async wrapper** 
+
+* 코드 작성에는 편하나 가독성으로 쓰지 않는 것으로!
+
+
+
+**에러 핸들링**
+
+* 지금껏 sequelize error는 try catch로 response에 바로 담아줬는데, 발생 예상되는 에러들을 ``throw``로 처리해주는 방식을 새로 알았다.
+
+* 나머지 에러는 다 next 로 넘겨줘서 500 (Internal Server error)로 처리.
+
+
+
+**TDD**
+
+장점
+
+* 테스트케이스를 짜면서 다양한 케이스들을 생각해볼 수 있는 것은 좋은 것 같다.
+* 기분이 좋다. 모든 케이스를 커버한 기분
+* postman으로 일일이 실행해주지 않아도 된다.
+
+단점
+
+* mock DB를 쓰려고 했으나 문서가 부족하고 다뤄줘야 할 변수들이 너무 많아서 포기..
+* 세팅에 시간이 많이 걸린다.
+* 단순히 received와 expect를 비교해주기 때문에 에러가 났을 때 어떤 에러인지 바로 알기 어렵다. 결국 ``console.log``로 에러를 찍어서 봐야 한다는 불편함.
+
+
+</details>
