@@ -65,4 +65,20 @@
 * 단순히 received와 expect를 비교해주기 때문에 에러가 났을 때 어떤 에러인지 바로 알기 어렵다. 결국 ``console.log``로 에러를 찍어서 봐야 한다는 불편함.
 
 
+**[Compositonal Customizing](https://www.notion.so/woongss/D-f1d2563621db4baaaf820c61ceeb28d5#bdee76f9cde74886bd6f10d2f1706b56)**
+
+**Editing Mode**
+- 뷰컨에 setEditing 이라는 게 있다는 걸 알았다. 이걸로 edit 모드를 일괄적으로 처리할 수 있어 좋다 
+
+### 오늘의 한마디
+
+
+> 파인애플
+```
+현재시각 00시 18분, 오늘은 깃을 잘못 만져서 코드를 한번 날려먹었다ㅎ  
+좋은게 좋은거라고 초반에 경험해서 다행이다. 다음주쯤에 이랬으면 멘탈 심하게 나갔을듯 ㅎ  
+오늘은 수정까지 폭풍 개발했다!! 뷰컨에 setEditing이라는 게 있다는 걸 처음 알았다. 디퍼블하고도 많이 친해지고, 많이 배워가는 하루
+```
+
+
 </details>
