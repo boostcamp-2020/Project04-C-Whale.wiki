@@ -3,9 +3,8 @@ Vue js를 공부합시다!
 ## Index
 ### [Vue 인스턴스](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Vue-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4)
 
-### [Vue 컴포넌트]()
+### [Vue 컴포넌트](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Vue-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8)
 
-### [Vue 컴포넌트 통신]()
 
 
 ### Reference
