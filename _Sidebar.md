@@ -38,7 +38,7 @@
 
 ------------------------------------------------------------------------------------------------------------
 
-### TroubleShooting
+### TroubleShooting & Study
 <details>
     <summary>🌄 Frontend</summary>
 </details>
