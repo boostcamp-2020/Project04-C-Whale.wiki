@@ -136,10 +136,15 @@
 
 ### J091 진영
 #### 어제 한 일
-- sequelize-mock 적용
-- test code에 따라 Label POST API 구현
-#### 오늘 목표
+- 유저 정보 확인 API 구현
 - naver OAuth 구현
+- 라벨 전체 조회 구현
+- 사용자 인증 middle ware 구현
+
+#### 오늘 목표
+- 라벨 C,U,D API 구현
+- 무중단 서버 CI/CD 구축
+- Vue.js 기본 셋팅
 
 ### S061 철웅
 #### 어제 한 일
