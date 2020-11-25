@@ -61,6 +61,7 @@ Request
 {
     title : '할일',
     projectId: 1,
+    sectionId: 1,
     labelIdList: [1,2,3],
     priorityId: 1,
     alarmId: 1,
@@ -73,7 +74,6 @@ Request
 Response
 ```
 {
-    id: 1,
     message: 'ok'
 }
 ```
@@ -92,6 +92,7 @@ Request
     labelIds: [1, 2, 3] || undefined,
     priority: 3 || undefined,
     parentId : 1 || undefined,
+    sectionId : 1 || undefined,
 }
 ```
 
@@ -178,7 +179,6 @@ Request
 Response
 ```
 {
-    id: 1,
     message: 'ok'
 }
 ```
@@ -243,7 +243,6 @@ Request
 Response
 ```
 {
-    id: 1,
     message: 'ok'
 }
 ```
