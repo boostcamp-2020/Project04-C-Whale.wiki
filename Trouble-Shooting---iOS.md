@@ -8,6 +8,8 @@
 - [CollectionViewListCell Customizing](#collectionviewlistcell-customizing)
 - [Xcode 빌드가 되지 않을 때](#xcode-빌드가-되지-않을-때)
 
+---
+
 > Nov 19, 2020 
 
 ### Task, Class vs Struct
