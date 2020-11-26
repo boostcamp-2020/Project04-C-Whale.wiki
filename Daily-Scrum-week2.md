@@ -167,3 +167,63 @@
 
 </details>
 
+<details>
+    <summary>2020-11-26</summary>
+
+### 성환
+#### 어제 한 일
+- 프로젝트 api 마무리
+- task api 구현
+- 위치변경 api 구현
+
+#### 오늘 목표
+- vue 공부 후 태스크 불러오는 화면 대략 구성
+
+### J090 진영
+#### 어제 한 일
+- vue.js 환경설정
+    - 공부한 내용 정리
+- 엔진엑스 배포
+
+#### 오늘 목표
+- 젠킨스 자동배포 설정
+- api 남은 부분 리팩토링
+- 로그인 화면개발 시작
+
+
+### J091 진영
+#### 어제 한 일
+- API 서버 CI & CD 구축
+    - Jenkins & Nginx & Docker
+- 라벨 API 구현
+    - CRUD 작업
+
+#### 오늘 목표
+- vue.js 학습 & 초기 화면 구현
+- 아직 개발되지 않은 API 구현
+- API 리팩토링
+- test error 해결
+
+
+### S061 철웅
+#### 어제 한 일
+- editing 모드 시 선택 기능 구현(전체 선택/해제 제외)
+- 테스트 코드 작성
+
+#### 오늘 목표
+- 드래그 앤 드랍
+- 추가 화면 구현
+- dev에 머지
+
+### S038 상윤
+#### 어제 한일
+- UIView on keyboard 구현
+- board view section 구분
+    - header & footer 추가 개발 필요
+    - 마지막 section `섹션추가` 섹션 필요 
+#### 오늘 목표
+- UIView on keyboard 구현
+- 메인프로젝트에 merge
+    - 아키텍쳐에 맞춰서
+
+</details>
