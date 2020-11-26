@@ -18,7 +18,7 @@
     <summary>🧑🏻‍💻 회의록</summary>
 
 - [Week 1](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Week1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [Week 2](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/11.16-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [Week 2](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Week2-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [Week 3]()
 </details>
 <details>
