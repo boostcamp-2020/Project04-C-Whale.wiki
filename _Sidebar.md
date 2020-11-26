@@ -50,6 +50,8 @@
 </details>
 <details>
     <summary>🍎 iOS</summary>
+
+- [Week 2](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Trouble-Shooting---iOS)
 </details>
 
 ---------------------------------------
