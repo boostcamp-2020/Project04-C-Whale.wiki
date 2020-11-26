@@ -43,6 +43,7 @@
     <summary>🌄 Frontend</summary>
 
 - [Vue js 스터디](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Vue-js-%EC%8A%A4%ED%84%B0%EB%94%94)
+- [Vue js eslint-loader 설정](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/vue-js-eslint-loader-autofix-%EC%84%A4%EC%A0%95)
 
 </details>
 <details>
