@@ -227,3 +227,64 @@
     - 아키텍쳐에 맞춰서
 
 </details>
+
+
+<details>
+    <summary>2020-11-27</summary>
+
+### 성환
+#### 어제 한 일
+- 머지 및 버그픽스
+- 컴포넌트 설계 회의
+- vue.js 스터디
+
+#### 오늘 목표
+- 데모
+- 회고
+
+### J090 진영
+#### 어제 한 일
+- 젠킨스 nginx 자동배포
+- 컴포넌트 설계 회의
+- 로그인 화면 구현
+
+#### 오늘 목표
+- dev 브랜치 머지 
+- 데모
+- 피어세션
+- 회고
+
+### J091 진영
+#### 어제 한 일
+- 페이지 분할 & 컴포넌트 설계 회의
+- API 서버 배포 스크립트 수정
+    - 새로운 버전 이미지의 docker container가 띄워진 이후, 도커 이미지와 volume을 제거하는 명령어를 추가
+- 코드 에러 수정
+    - naver oauth login을 하는 과정에서, 객체 구조 분해 문법 오류 수정
+
+#### 오늘 목표
+- forever module 추가 후 git에 배포 버전 올리기
+- 발표 준비 !!
+- 회고
+
+
+### S061 철웅
+#### 어제 한 일
+- 추가화면 모달 구현
+
+#### 오늘 목표
+- 추가화면 합쳐서 dev에 머지
+- **데모, 성공적.**
+
+### S038 상윤
+#### 어제 한일
+- Task Add View 구현
+    - keyboard위로 올라오기
+    - visual effect view로 회색처리 후 tab gesture로 삭제, 수정계속 띄우기
+    - date picker구현, button layout 구현
+#### 오늘 목표
+- board view header / section
+- task add view submit button 색상 예외처리
+- 데모
+
+</details>
