@@ -44,6 +44,7 @@ GET /api/task/:taskId
 | alarm | **OBJECT, NULL** | 작업에 할당된 알람(``id: number``) 알람이 없으면 ``null``  |
 | dueDate | **DATE** | 작업의 마감일. |
 | position | **NUMBER** | 화면상에서 작업의 위치|
+| isDone | **BOOLEAN** | 작업 완료 여부 |
 | createdAt |  **DATE** | 작업의 생성시간.|
 | updatedAt | **DATE** | 작업의 최신 업데이트 시간. |
 | childTasks | **ARRAY** | 하위 작업의 리스트. 하나의 작업 객체와 동일한 데이터가 들어감. 하위 작업이 없을시 빈 배열(``[]``). |
@@ -58,6 +59,7 @@ GET /api/task/:taskId
     alarm: { ... },
     dueDate: '2020-11-18',
     position: 1,
+    isDone: true,
     createdAt: '2020-11-18T07:12:41.000Z',
     updatedAt: '2020-11-18T07:12:41.000Z'
     childTasks: [{id: 2, title: ...},{}, ...],
@@ -123,6 +125,7 @@ PATCH /api/task/:taskId
 | sectionId | **CONDITIONAL** | **NUMBER** | 작업이 할당된 섹션 고유 번호.  |
 | labelIdList | **CONDITIONAL** |  **ARRAY** | 작업에 할당할 라벨 고유 번호의 리스트. 없을 경우 빈 배열 |
 | priorityId | **CONDITIONAL** |  **NUMBER** | 작업에 할당할 우선순위의 고유번호 |
+| isDone | **CONDITIONAL** | **BOOLEAN** | 작업 완료 여부
 | alarmId | **CONDITIONAL** |  **NUMBER** | 작업에 할당할 알람의 고유번호 |
 | dueDate | **CONDITIONAL** |  **DATE** | 작업에 할당할 마감일 |
 | parentId | **CONDITIONAL** |  **NUMBER** | 상위작업의 고유번호. 하위작업일 경우만 할당 |
@@ -132,7 +135,8 @@ PATCH /api/task/:taskId
 {
     title : '할일 변경'
     dueDate: '2020-11-19'
-    projectId: 1
+    projectId: 1,
+    isDone: true
     labelIds: [1, 2, 3]
     priority: 3
     parentId : 1
