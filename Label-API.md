@@ -16,7 +16,7 @@ GET /api/label
 Response Description
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
-| **labels** |   **Array** |  라벨 배열 |
+| **labels** |   **ARRAY** |  라벨 배열 |
 | **title** |   **STRING** |  라벨 제목 |
 | **color** |   **STRING** |  라벨 색상 |
 
