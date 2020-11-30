@@ -97,3 +97,11 @@ func remove(at index: Int) -> Int {
 
 }
 ```
+
+### 특정 protocol을 채택한 extension에서 메소드 분리가 필요한 경우
+- 프로토콜 메소드 하단에 `//MARK: - Helper Functions` 로 구분해서 배치한다.
+
+### protocol을 채택하지 않은 extension
+- 특정한 기능을 위한 메소드들이 30줄 이상이면 별도의 extension으로 분리한다. 단, `MARK`를 통해 기능을 명시한다.
+  - 30줄 이하일 때 분리가 필요하다고 판단되면, 팀원과 상의하에 분리할 수 있다.
+- 특정 protocol을 채택한 extension보다 위에 배치한다.
