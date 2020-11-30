@@ -14,7 +14,7 @@
   - 위의 함수가 실행되고 종료된 후 그 다음 아래의 함수가 실행된다.
   - `commit('함수명', '전달 인자')`로 실행
     - ![image](https://user-images.githubusercontent.com/40550453/100542923-797f5700-3290-11eb-9dc1-66df8373b58e.png)
-    - 이 때, created 함수는 arrow function이면 `created(): function() {}` 의 표현을 해줘야한다.  arrow function의 내부 this는 메소드를 소유한 객체를 가리키지 않고 상위 컨텍스트인 전역 객체 windows를 가리킨다. 따라서, ES6의 축약 메소드를 사용해서 vue의 instance를 가리키는 것이 좋다.
+    - 이 때, created 함수는 arrow function이 아니라 `created(): function() {}` 의 표현을 해줘야한다. arrow function의 내부 this는 메소드를 소유한 객체를 가리키지 않고 상위 컨텍스트인 전역 객체 windows를 가리킨다. 따라서, ES6의 축약 메소드를 사용해서 vue의 instance를 가리키는 것이 좋다.
 
 - Actions
 
