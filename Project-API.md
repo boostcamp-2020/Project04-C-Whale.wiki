@@ -135,7 +135,7 @@ Response
 ## Project Patch API
 URL
 ```
-Patch /api/project/:projectID
+PATCH /api/project/:projectID
 ```
 Request Description
 | Name          | Required           | Type|  Description  | 
