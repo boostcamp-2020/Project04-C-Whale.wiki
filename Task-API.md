@@ -156,6 +156,29 @@ PATCH /api/task/:taskId
 }
 ```
 
+## Task Position PATCH API
+URL
+```
+PATCH /api/task/:taskId/position
+```
+Request Description
+| Name          | Required           | Type|  Description  | 
+| :------------- |:--------------|:------------|:------------|
+| orderedTasks | **REQUIRED** |  **ARRAY** | 화면에 보여질 순서대로 정렬된 하위 [task id](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Task-API) 배열  |
+
+Request
+```
+{
+    orderedTasks : [uuid1, uuid2, uuid3, ...]
+}
+```
+
+Response
+```
+{
+    message: 'ok'
+}
+```
 
 ## Task Delete API
 URL
