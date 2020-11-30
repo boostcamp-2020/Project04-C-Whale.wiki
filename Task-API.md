@@ -111,11 +111,23 @@ POST /api/task
 ```
 
 ## Task Patch API
-URL
+**URL**
 ```
 PATCH /api/task/:taskId
 ```
-Request
+**Request Description**
+| Name          | Required           | Type|  Description  | 
+| :------------- |:--------------|:------------|:------------|
+| title | **REQUIRED** |  **STRING** | 작업의 제목 |
+| projectId  | **REQUIRED** | **NUMBER** | 작업이 할당된 프로젝트 고유 번호. default는 '관리함'의 고유번호 |
+| sectionId | **REQUIRED** | **NUMBER* | 작업이 할당된 섹션 고유 번호.  |
+| labelIdList | **CONDITIONAL** |  **ARRAY** | 작업에 할당할 라벨 고유 번호의 리스트. 없을 경우 빈 배열 |
+| priorityId | **CONDITIONAL** |  **NUMBER** | 작업에 할당할 우선순위의 고유번호 |
+| alarmId | **CONDITIONAL** |  **NUMBER** | 작업에 할당할 알람의 고유번호 |
+| dueDate | **REQUIRED** |  **DATE** | 작업에 할당할 마감일 |
+| parentId | **CONDITIONAL** |  **NUMBER** | 상위작업의 고유번호. 하위작업일 경우만 할당 |
+| position | **REQUIRED** |  **NUMBER** | 화면 상에서 작업의 위치. |
+
 ```
 {
     title : '할일 변경' || undefined,
