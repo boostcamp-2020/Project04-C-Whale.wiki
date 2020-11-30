@@ -10,7 +10,7 @@
 
 .vscode/setting.json에 
 
-```jso
+```json
 "eslint.workingDirectories": [
     ['./client','./server']
   ]
