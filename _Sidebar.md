@@ -33,7 +33,7 @@
 
 - [Week 1]()
 - [Week 2](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Week2-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-- [Week 3]()
+- [Week 3](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Week3-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 </details>
 
 ------------------------------------------------------------------------------------------------------------
