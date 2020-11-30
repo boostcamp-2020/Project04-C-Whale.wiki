@@ -60,3 +60,27 @@ if let index = index(of: thing, in: lotsOfThings),
   // Didn't find it.
 }
 ```
+
+### 배치 순서
+> 접근제한자는 다음 순서대로 배치: private - private(set) - internal(생략) - public
+
+```
+// MARK: - Constants
+
+// MARK: - Properties
+
+// MARK: Views
+
+@IBOutlet weak private var addButton: UIButton!
+private var label = UILabel()
+
+// MARK: - View Life Cycle
+
+// MARK: - Initialize
+
+// MARK: - Methods
+
+// MARK: Private
+
+// MARK: IBActions
+```
