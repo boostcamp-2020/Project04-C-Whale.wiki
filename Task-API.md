@@ -31,24 +31,21 @@
 
 
 ## Task GET API
-URL
+**URL**
 ```
 GET /api/task/:taskId
 ```
-Response
-```
-{
-    id : 1,
-    title: '작업1',
-    labels: [{id: 1, title: 'FE'},],
-    priority: {id: 1, title: '우선순위1'},
-    alarm: {...},
-    dueDate: '2020-11-18',
-    createdAt: '2020-11-18T07:12:41.000Z',
-    updatedAt: '2020-11-18T07:12:41.000Z'
-    childTasks: [{id: 2, title: ...},{}, ...],
-}
-```
+**Response**
+| Name          | Type|  Description  | 
+| :------------- |:------------|:------------|
+| title  | **STRING** | 작업의 제목. ex) ``'vuejs 공부'``  |
+| labels | **ARRAY** | 작업에 할당된 라벨(``id: number, title: string``) 리스트. 라벨이 없으면 빈 배열(``[]``) ex) ``[{id: 1, title: 'FE'},]`` |
+| priority | **OBJECT** | 작업에 할당된 우선순위(``id: number, title: string)`` 우선순위가 없으면 ``null`` ex) ``{id: 1, title: '우선순위1'}`` |
+| alarm | **OBJECT** | 작업에 할당된 알람(``id: number``) 알람이 없으면 ``null`` ex) {id: 1}  |
+| dueDate | **DATE** | 작업의 마감일. ex) ``'2020-11-18'``|
+| createdAt |  **DATE** | 작업의 생성시간. ex) ``'2020-11-18T07:12:41.000Z'``|
+| updatedAt | **DATE** | 작업의 최신 업데이트 시간. ex) ``'2020-11-18T07:12:41.000Z'`` |
+| childTasks | **ARRAY** | 하위 작업의 리스트. 하나의 작업 객체와 동일한 데이터가 들어감. 하위 작업이 없을시 빈 배열(``[]``). ex) ``[{id: 2, title: ...},{}, ...]``|
 
 ## Task Post API
 
