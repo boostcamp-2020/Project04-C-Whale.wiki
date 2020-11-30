@@ -11,6 +11,7 @@
 - 할고래DO는 [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)를 준수한다
 
 ## Coding Convention Rule
+> 아래에 따로 명시하지 않는 내용은 [Google Swift Style Guide](https://google.github.io/swift/#properties)을 준수한다.
 
 ### private extension
 - private extension 내부의 메소드에는 `private` 키워드를 붙이지 않는다.
