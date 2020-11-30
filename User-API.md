@@ -25,6 +25,12 @@ URL
 GET /api/user/me
 ```
 
+Response Description
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| **name** |   **STRING** | 사용자 이름 또는 닉네임 |
+| **email** |   **STRING** | 사용자 이메일 주소 |
+
 Response
 ```
 {
@@ -33,10 +39,3 @@ Response
     email: "aaa@aaa",
 }
 ```
-
-Response Description
-
-| Name   |    Type |     Description  |
-| :-------------  |:--------------|:--------------|
-| **name** |   **STRING** | 사용자 이름 또는 닉네임 |
-| **email** |   **STRING** | 사용자 이메일 주소 |
