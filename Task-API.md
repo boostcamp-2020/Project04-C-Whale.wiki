@@ -35,25 +35,55 @@
 ```
 GET /api/task/:taskId
 ```
-**Response**
+**Response Description**
 | Name          | Type|  Description  | 
 | :------------- |:------------|:------------|
-| title  | **STRING** | 작업의 제목. ex) ``'vuejs 공부'``  |
-| labels | **ARRAY** | 작업에 할당된 라벨(``id: number, title: string``) 리스트. 라벨이 없으면 빈 배열(``[]``) ex) ``[{id: 1, title: 'FE'},]`` |
-| priority | **OBJECT** | 작업에 할당된 우선순위(``id: number, title: string)`` 우선순위가 없으면 ``null`` ex) ``{id: 1, title: '우선순위1'}`` |
-| alarm | **OBJECT** | 작업에 할당된 알람(``id: number``) 알람이 없으면 ``null`` ex) {id: 1}  |
-| dueDate | **DATE** | 작업의 마감일. ex) ``'2020-11-18'``|
-| createdAt |  **DATE** | 작업의 생성시간. ex) ``'2020-11-18T07:12:41.000Z'``|
-| updatedAt | **DATE** | 작업의 최신 업데이트 시간. ex) ``'2020-11-18T07:12:41.000Z'`` |
-| childTasks | **ARRAY** | 하위 작업의 리스트. 하나의 작업 객체와 동일한 데이터가 들어감. 하위 작업이 없을시 빈 배열(``[]``). ex) ``[{id: 2, title: ...},{}, ...]``|
+| title  | **STRING** | taskId에 해당하는 작업의 제목.   |
+| labels | **ARRAY** | 작업에 할당된 라벨(``id: number, title: string``) 리스트. 라벨이 없으면 빈 배열(``[]``) |
+| priority | **OBJECT, NULL** | 작업에 할당된 우선순위(``id: number, title: string)`` 우선순위가 없으면 ``null`` |
+| alarm | **OBJECT, NULL** | 작업에 할당된 알람(``id: number``) 알람이 없으면 ``null``  |
+| dueDate | **DATE** | 작업의 마감일. |
+| position | **NUMBER** | 화면상에서 작업의 위치|
+| createdAt |  **DATE** | 작업의 생성시간.|
+| updatedAt | **DATE** | 작업의 최신 업데이트 시간. |
+| childTasks | **ARRAY** | 하위 작업의 리스트. 하나의 작업 객체와 동일한 데이터가 들어감. 하위 작업이 없을시 빈 배열(``[]``). |
 
+**Response Example**
+```
+{
+    id : 1,
+    title: '작업1',
+    labels: [{id: 1, title: 'FE'},],
+    priority: {id: 1, title: '우선순위1'},
+    alarm: { ... },
+    dueDate: '2020-11-18',
+    position: 1,
+    createdAt: '2020-11-18T07:12:41.000Z',
+    updatedAt: '2020-11-18T07:12:41.000Z'
+    childTasks: [{id: 2, title: ...},{}, ...],
+}
+```
 ## Task Post API
 
 URL
 ```
 POST /api/task
 ```
-Request
+
+**Request Description**
+| Name          | Required           | Type|  Description  | 
+| :------------- |:--------------|:------------|:------------|
+| title | **REQUIRED** |  **STRING** | 작업의 제목 |
+| projectId  | **REQUIRED** | **NUMBER** | 작업이 할당된 프로젝트 고유 번호. default는 '관리함'의 고유번호 |
+| sectionId | **REQUIRED** | **NUMBER* | 작업이 할당된 섹션 고유 번호.  |
+| labelIdList | **CONDITIONAL** |  **ARRAY** | 작업에 할당할 라벨 고유 번호의 리스트. 없을 경우 빈 배열 |
+| priorityId | **CONDITIONAL** |  **NUMBER** | 작업에 할당할 우선순위의 고유번호 |
+| alarmId | **CONDITIONAL** |  **NUMBER** | 작업에 할당할 알람의 고유번호 |
+| dueDate | **REQUIRED** |  **DATE** | 작업에 할당할 마감일 |
+| parentId | **CONDITIONAL** |  **NUMBER** | 상위작업의 고유번호. 하위작업일 경우만 할당 |
+| position | **REQUIRED** |  **NUMBER** | 화면 상에서 작업의 위치. |
+
+**Request Example**
 ```
 {
     title : '할일',
@@ -68,7 +98,12 @@ Request
 }
 ```
 
-Response
+**Response Description**
+| Name          | Required           | Type|  Description  | 
+| :------------- |:--------------|:------------|:------------|
+| message | **REQUIRED** |  **STRING** | 요청이 성공했을 때 전달하는 메시지. 'ok' |
+
+**Response Example**
 ```
 {
     message: 'ok'
