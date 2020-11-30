@@ -13,6 +13,19 @@
 ## Coding Convention Rule
 > 아래에 따로 명시하지 않는 내용은 [Google Swift Style Guide](https://google.github.io/swift/#properties)을 준수한다.
 
+### method
+- return 앞에 한 줄은 띈다.
+- 중간에 공백은 의미있는 단위로 구분한다.
+```swift
+func filterCompletedIfNeeded(for displayedTasks: [TaskListModels.DisplayedTask]) -> [TaskListModels.DisplayedTask] {
+    guard displayCompleted else {
+        return displayedTasks.filter { !$0.isCompleted }
+    }
+    
+    return displayedTasks
+}
+```
+
 ### private extension
 - private extension 내부의 메소드에는 `private` 키워드를 붙이지 않는다.
 
