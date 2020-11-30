@@ -117,4 +117,4 @@ Response
 Response Description
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
-| **message** |   **STRING** | 수정에 성공했다는 의미의 'ok ' |
+| **message** |   **STRING** | 삭제에 성공했다는 의미의 'ok ' |
