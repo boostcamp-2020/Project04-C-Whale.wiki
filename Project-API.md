@@ -62,7 +62,7 @@ Response Description
 | isList |  **BOOLEAN** |  목록뷰일경우 true, 칸반뷰일경우 false  |
 | sections |  **ARRAY** |  하위 섹션 데이터 |
 | section.id |  **UUID** |  섹션 ID |
-| section.tasks |  **ARRAY** |  하위 작업 정보 |
+| section.tasks |  **ARRAY** |  하위 작업 정보 [Task API](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Task-API) 참조 |
 
 Response
 ```
