@@ -189,7 +189,7 @@ DELETE /api/task/:taskId
 Request Description
 | Name          | Required        | Type       | Description |
 | :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
-| taskId    | **REQUIRED**    | **QueryString**   | 삭제할 task의 UUID |
+| taskId    | **REQUIRED**    | **QUERY_STRING**   | 삭제할 task의 UUID |
 
 Response Description
 | Name   |    Type |     Description  |
@@ -242,12 +242,12 @@ GET /api/task/:taskId/comment
 Request Description
 | Name          | Required        | Type       | Description |
 | :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
-| taskId    | **REQUIRED**    | **QueryString**   | 작업의 코멘트들을 조회할 task의 UUID |
+| taskId    | **REQUIRED**    | **QUERY_STRING**   | 작업의 코멘트들을 조회할 task의 UUID |
 
 Response Description
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
-| **comments** |   **Array** |  코멘트 배열 |
+| **comments** |   **ARRAY** |  코멘트 배열 |
 | **id** |   **STRING** |  코멘트 UUID |
 | **content** |   **STRING** |  content 내용(일반 평문 or URL or IMAGE_URL) |
 
@@ -273,8 +273,8 @@ POST /api/task/:taskId/comment
 Request Description
 | Name          | Required        | Type       | Description |
 | :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
-| taskId    | **REQUIRED**    | **QueryString**   | 코멘트를 남길 task의 UUID |
-| content    | **REQUIRED**    | **String**   | 코멘트의 내용(평문 || URL || IMAGE_URL) |
+| taskId    | **REQUIRED**    | **QUERY_STRING**   | 코멘트를 남길 task의 UUID |
+| content    | **REQUIRED**    | **STRING**   | 코멘트의 내용(평문 || URL || IMAGE_URL) |
 
 Request
 ```
@@ -286,7 +286,7 @@ Request
 Response Description
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
-| **message** |   **String** |  코멘트 생성에 성공했다는 'ok' 메시지 |
+| **message** |   **STRING** |  코멘트 생성에 성공했다는 'ok' 메시지 |
 
 Response
 ```
@@ -304,9 +304,9 @@ PUT /api/task/:taskId/comment/:commentId
 Request Description
 | Name          | Required        | Type       | Description |
 | :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
-| taskId    | **REQUIRED**    | **QueryString**   | 코멘트를 수정할 task의 UUID |
-| commentId    | **REQUIRED**    | **QueryString**   | 수정할 코멘트의 UUID |
-| content    | **REQUIRED**    | **String**   | 수정할 코멘트의 내용(평문 || URL || IMAGE_URL) |
+| taskId    | **REQUIRED**    | **QUERY_STRING**   | 코멘트를 수정할 task의 UUID |
+| commentId    | **REQUIRED**    | **QUERY_STRING**   | 수정할 코멘트의 UUID |
+| content    | **REQUIRED**    | **STRING**   | 수정할 코멘트의 내용(평문 || URL || IMAGE_URL) |
 
 Request
 ```
@@ -317,7 +317,7 @@ Request
 Response Description
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
-| **message** |   **String** |  코멘트 수정에 성공했다는 'ok' 메시지 |
+| **message** |   **STRING** |  코멘트 수정에 성공했다는 'ok' 메시지 |
 
 ```
 Response
@@ -336,13 +336,13 @@ DELETE /api/task/:taskId/comment/:commentId
 Request Description
 | Name          | Required        | Type       | Description |
 | :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
-| taskId    | **REQUIRED**    | **QueryString**   | 코멘트를 삭제할 task의 UUID |
-| commentId    | **REQUIRED**    | **QueryString**   | 삭제할 코멘트의 UUID |
+| taskId    | **REQUIRED**    | **QUERY_STRING**   | 코멘트를 삭제할 task의 UUID |
+| commentId    | **REQUIRED**    | **QUERY_STRING**   | 삭제할 코멘트의 UUID |
 
 Response Description
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
-| **message** |   **String** |  코멘트 삭제에 성공했다는 'ok' 메시지 |
+| **message** |   **STRING** |  코멘트 삭제에 성공했다는 'ok' 메시지 |
 
 Response
 ```
@@ -361,7 +361,7 @@ GET /api/task/:taskId/bookmark
 Request Description
 | Name          | Required        | Type       | Description |
 | :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
-| taskId    | **REQUIRED**    | **QueryString**   | 조회할 task의 UUID |
+| taskId    | **REQUIRED**    | **QUERY_STRING**   | 조회할 task의 UUID |
 
 Response
 ```
@@ -392,8 +392,8 @@ POST /api/task/:taskId/bookmark
 Request Description
 | Name          | Required        | Type       | Description |
 | :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
-| taskId    | **REQUIRED**    | **QueryString**   | 북마크를 생성할 task의 UUID |
-| url    | **REQUIRED**    | **String**   | 북마크를 생성할 url |
+| taskId    | **REQUIRED**    | **QUERY_STRING**   | 북마크를 생성할 task의 UUID |
+| url    | **REQUIRED**    | **STRING**   | 북마크를 생성할 url |
 
 Request
 ```
@@ -405,7 +405,7 @@ Request
 Response Description
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
-| **message** |   **String** |  생성에 성공했다는 'ok' 메시지 |
+| **message** |   **STRING** |  생성에 성공했다는 'ok' 메시지 |
 
 Response
 ```
@@ -423,9 +423,9 @@ PUT /api/task/:taskId/bookmark/:bookmarkId
 Request Description
 | Name          | Required        | Type       | Description |
 | :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
-| taskId    | **REQUIRED**    | **QueryString**   | 북마크를 수정할 task의 UUID |
-| bookmarkId    | **REQUIRED**    | **QueryString**   | 수정할 bookmark의 UUID |
-| url    | **REQUIRED**    | **String**   | 새롭게 수정할 url |
+| taskId    | **REQUIRED**    | **QUERY_STRING**   | 북마크를 수정할 task의 UUID |
+| bookmarkId    | **REQUIRED**    | **QUERY_STRING**   | 수정할 bookmark의 UUID |
+| url    | **REQUIRED**    | **STRING**   | 새롭게 수정할 url |
 
 
 Request
@@ -438,7 +438,7 @@ Request
 Response Description
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
-| **message** |   **String** |  수정에 성공했다는 'ok' 메시지 |
+| **message** |   **STRING** |  수정에 성공했다는 'ok' 메시지 |
 
 Response
 ```
@@ -456,13 +456,13 @@ DELETE /api/task/:taskId/bookmark/:bookmarkId
 Request Description
 | Name          | Required        | Type       | Description |
 | :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
-| taskId    | **REQUIRED**    | **QueryString**   | 북마크를 삭제할 task의 UUID |
-| bookmarkId    | **REQUIRED**    | **QueryString**   | 삭제할 bookmark의 UUID |
+| taskId    | **REQUIRED**    | **QUERY_STRING**   | 북마크를 삭제할 task의 UUID |
+| bookmarkId    | **REQUIRED**    | **QUERY_STRING**   | 삭제할 bookmark의 UUID |
 
 Response Description
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
-| **message** |   **String** |  삭제에 성공했다는 'ok' 메시지 |
+| **message** |   **STRING** |  삭제에 성공했다는 'ok' 메시지 |
 
 Response
 ```
