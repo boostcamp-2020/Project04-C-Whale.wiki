@@ -2,7 +2,7 @@
 ### Project CRUD
 | Method | url                                      | description                       |
 | ------ | ----------------------------------------- | ------------------------------- |
-| GET    | api/project | project 전체 조회 |
+| GET    | api/project/info | project 전체 정보 조회 |
 | GET    | api/project/:projectId | project 개별 조회 |
 | POST   | api/project | project 생성 | 
 | PATCH | api/project/:projectId | project 제목 수정 |
@@ -23,17 +23,27 @@ URL
 ```
 GET /api/project
 ```
+Response Description
+
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| id |   **UUID** |  프로젝트 ID |
+| title |   **STRING** |  프로젝트 이름 |
+| taskCount |  **INT** |  하위 작업 개수 |
+
 
 Response
 ```
 [
     {
-        id : 1,
+        id : UUID,
         title: '프로젝트 이름',
         taskCount: 3    
     }
 ]
 ```
+
+
 
 ## Project GET API (프로젝트 개별 조회)
 
@@ -43,12 +53,23 @@ URL
 GET /api/project/:projectId
 ```
 
+Response Description
+
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| id |   **UUID** |  프로젝트 ID |
+| title |   **STRING** |  프로젝트 이름 |
+| isList |  **BOOLEAN** |  목록뷰일경우 true, 칸반뷰일경우 false  |
+| sections |  **ARRAY** |  하위 섹션 데이터 |
+| section.id |  **UUID** |  섹션 ID |
+| section.tasks |  **ARRAY** |  하위 작업 정보 |
+
 Response
 ```
 {
     id : 1,
     title: '프로젝트 이름',
-    type: 'list || board',
+    isList: true,
     sections: 
     [
         {
@@ -64,7 +85,7 @@ Response
                     dueDate: '2020-11-18',
                     createdAt: '2020-11-18T07:12:41.000Z',
                     updatedAt: '2020-11-18T07:12:41.000Z'
-                    childTasks: [{id: 2, title: ...},{}, ...],
+                    tasks: [{id: 2, title: ...},{}, ...],
                 }
             ]
         }
@@ -75,40 +96,64 @@ Response
 ```
 
 
+
 ## Project Post API
 
 URL
 ```
 POST /api/project
 ```
+Request Description
+| Name          | Required           | Type|  Description  | 
+| :------------- |:--------------|:------------|:------------|
+| title | **REQUIRED** |  **STRING** | 프로젝트 이름  |
+| isList  | **REQUIRED** | **BOOLEAN** | 목록뷰: true, 칸반뷰: false  |
+| isFavorite | **CONDITIONAL** (default=false) | **BOOLEAN** | 즐겨찾기에 추가 여부  |
+
 Request
 ```
 {
     title : '프로젝트 이름',
-    type: 'list || board',
+    isList: true,
     isFavorite : true || false
 }
 ```
+Response Description
+
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| message |   **STRING** |  요청 성공시 'OK' |
 
 Response
 ```
 {
     message: 'ok',
-    id: 1,
 }
 ```
+
 
 ## Project Patch API
 URL
 ```
 Patch /api/project/:projectID
 ```
+Request Description
+| Name          | Required           | Type|  Description  | 
+| :------------- |:--------------|:------------|:------------|
+| title | **REQUIRED** |  **STRING** | 프로젝트 이름  |
+
 Request
 ```
 {
     title : '새로운 프로젝트 이름', 
 }
 ```
+Response Description
+
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| message |   **STRING** |  요청 성공시 'OK' |
+
 
 Response
 ```
@@ -122,14 +167,27 @@ URL
 ```
 PUT /api/project/projectId
 ```
+Request Description
+| Name          | Required           | Type|  Description  | 
+| :------------- |:--------------|:------------|:------------|
+| title | **REQUIRED** |  **STRING** | 프로젝트 이름  |
+| isList  | **REQUIRED** | **BOOLEAN** | 목록뷰: true, 칸반뷰: false  |
+| isFavorite | **CONDITIONAL** (default=false) | **BOOLEAN** | 즐겨찾기에 추가 여부  |
+
 Request
 ```
 {
     title : '프로젝트 이름',
-    type: 'list || board',
+    isList: false,
     isFavorite : true || false
 }
 ```
+
+Response Description
+
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| message |   **STRING** |  요청 성공시 'OK' |
 
 Response
 ```
@@ -155,6 +213,11 @@ URL
 ```
 POST /api/project/:projectId/section
 ```
+Request Description
+| Name          | Required           | Type|  Description  | 
+| :------------- |:--------------|:------------|:------------|
+| title | **REQUIRED** |  **STRING** | 섹션 이름  |
+
 Request
 ```
 {
@@ -174,6 +237,11 @@ URL
 ```
 PATCH /api/project/:projectId/section/:sectionId
 ```
+Request Description
+| Name          | Required           | Type|  Description  | 
+| :------------- |:--------------|:------------|:------------|
+| title | **REQUIRED** |  **STRING** | 섹션 이름  |
+
 Request
 ```
 {
