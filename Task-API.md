@@ -159,6 +159,15 @@ URL
 DELETE /api/task/:taskId
 ```
 
+Request Description
+| Name          | Required        | Type       | Description |
+| :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
+| taskId    | **REQUIRED**    | **QueryString**   | 삭제할 task의 UUID |
+
+Response Description
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| **message** |   **STRING** |  작업 삭제에 성공했다는 'ok' 메시지 |
 Response
 ```
 {
