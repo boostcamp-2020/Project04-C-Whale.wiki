@@ -84,3 +84,16 @@ private var label = UILabel()
 
 // MARK: IBActions
 ```
+
+### annotation
+- 8글자 이하는 한 줄, 그 이상은 두 줄로 사용한다.
+```swift
+@objc func didTappedButton() {
+
+}
+
+@discardableResult
+func remove(at index: Int) -> Int {
+
+}
+```
