@@ -14,11 +14,9 @@ GET /api/user/oauth/
 redirect URL의 query값으로 token이 넘어온다.
 
 Response Description
-```
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
 | **token** |   **QUERY_STRING** | jwt token string |
-```
 
 ## User GET API (사용중인 user의 정보 확인)
 
@@ -37,9 +35,8 @@ Response
 ```
 
 Response Description
-```
+
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
 | **name** |   **STRING** | 사용자 이름 또는 닉네임 |
 | **email** |   **STRING** | 사용자 이메일 주소 |
-```
