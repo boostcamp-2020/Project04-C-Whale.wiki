@@ -197,29 +197,56 @@ URL
 ```
 GET /api/task/:taskId/comment
 ```
+
+Request Description
+| Name          | Required        | Type       | Description |
+| :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
+| taskId    | **REQUIRED**    | **QueryString**   | 작업의 코멘트들을 조회할 task의 UUID |
+
+Response Description
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| **comments** |   **Array** |  코멘트 배열 |
+| **id** |   **STRING** |  코멘트 UUID |
+| **content** |   **STRING** |  content 내용(일반 평문 or URL or IMAGE_URL) |
+
 Response
 ```
 {
     comments:
     [
         {
-            id: 1,
+            id: 12qwro34-14isetuj-sreio42,
             content: 'https://...'
         }
     ]
 }
 ```
+
 ## Task - Comment Post API
 URL
 ```
 POST /api/task/:taskId/comment
 ```
+
+Request Description
+| Name          | Required        | Type       | Description |
+| :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
+| taskId    | **REQUIRED**    | **QueryString**   | 코멘트를 남길 task의 UUID |
+| content    | **REQUIRED**    | **String**   | 코멘트의 내용(평문 || URL || IMAGE_URL) |
+
 Request
 ```
 {
     content : '[내일 봐야할 것](https://www.naver.com) 공부하자!'
 }
 ```
+
+Response Description
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| **message** |   **String** |  코멘트 생성에 성공했다는 'ok' 메시지 |
+
 Response
 ```
 {
@@ -233,11 +260,24 @@ URL
 PUT /api/task/:taskId/comment/:commentId
 ```
 
+Request Description
+| Name          | Required        | Type       | Description |
+| :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
+| taskId    | **REQUIRED**    | **QueryString**   | 코멘트를 수정할 task의 UUID |
+| commentId    | **REQUIRED**    | **QueryString**   | 수정할 코멘트의 UUID |
+| content    | **REQUIRED**    | **String**   | 수정할 코멘트의 내용(평문 || URL || IMAGE_URL) |
+
 Request
 ```
 {
     'content': '코멘트 수정'
 }
+
+Response Description
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| **message** |   **String** |  코멘트 수정에 성공했다는 'ok' 메시지 |
+
 ```
 Response
 ```
@@ -251,6 +291,18 @@ URL
 ```
 DELETE /api/task/:taskId/comment/:commentId
 ```
+
+Request Description
+| Name          | Required        | Type       | Description |
+| :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
+| taskId    | **REQUIRED**    | **QueryString**   | 코멘트를 삭제할 task의 UUID |
+| commentId    | **REQUIRED**    | **QueryString**   | 삭제할 코멘트의 UUID |
+
+Response Description
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| **message** |   **String** |  코멘트 삭제에 성공했다는 'ok' 메시지 |
+
 Response
 ```
 {
@@ -259,31 +311,61 @@ Response
 ```
 
 ## Task - Bookmark Get API
+
 URL
 ```
 GET /api/task/:taskId/bookmark
 ```
+
+Request Description
+| Name          | Required        | Type       | Description |
+| :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
+| taskId    | **REQUIRED**    | **QueryString**   | 조회할 task의 UUID |
+
 Response
 ```
 {
     bookmarks:
-    {
-        id: 1,
-        url: 'https://....'
-    }
+    [
+    	{
+        	id: qwea123-w45sdf-14dgo45,
+        	url: 'https://....'
+    	},
+    ]
 }
 ```
+
+Response Description
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| **bookmarks** |   **Array** |  북마크 배열 |
+| **id** |   **STRING** |  북마크 UUID |
+| **url** |   **STRING** |  북마크 URL 정보 |
+
 ## Task - Bookmark Post API
 URL
 ```
 POST /api/task/:taskId/bookmark
 ```
+
+Request Description
+| Name          | Required        | Type       | Description |
+| :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
+| taskId    | **REQUIRED**    | **QueryString**   | 북마크를 생성할 task의 UUID |
+| url    | **REQUIRED**    | **String**   | 북마크를 생성할 url |
+
 Request
 ```
 {
     url : 'https://...'
 }
 ```
+
+Response Description
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| **message** |   **String** |  생성에 성공했다는 'ok' 메시지 |
+
 Response
 ```
 {
@@ -297,12 +379,26 @@ URL
 PUT /api/task/:taskId/bookmark/:bookmarkId
 ```
 
+Request Description
+| Name          | Required        | Type       | Description |
+| :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
+| taskId    | **REQUIRED**    | **QueryString**   | 북마크를 수정할 task의 UUID |
+| bookmarkId    | **REQUIRED**    | **QueryString**   | 수정할 bookmark의 UUID |
+| url    | **REQUIRED**    | **String**   | 새롭게 수정할 url |
+
+
 Request
 ```
 {
     url : 'https://another...'
 }
 ```
+
+Response Description
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| **message** |   **String** |  수정에 성공했다는 'ok' 메시지 |
+
 Response
 ```
 {
@@ -315,6 +411,18 @@ URL
 ```
 DELETE /api/task/:taskId/bookmark/:bookmarkId
 ```
+
+Request Description
+| Name          | Required        | Type       | Description |
+| :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
+| taskId    | **REQUIRED**    | **QueryString**   | 북마크를 삭제할 task의 UUID |
+| bookmarkId    | **REQUIRED**    | **QueryString**   | 삭제할 bookmark의 UUID |
+
+Response Description
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| **message** |   **String** |  삭제에 성공했다는 'ok' 메시지 |
+
 Response
 ```
 {
