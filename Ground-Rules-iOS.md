@@ -9,3 +9,53 @@
 - 함께 논의한 `// MARK` 등을 활용하여 코드 가독성을 높인다
 - Naming이나 Convention규칙은 [swift api design guideline](https://swift.org/documentation/api-design-guidelines/)을 따른다.
 - 할고래DO는 [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)를 준수한다
+
+## Coding Convention Rule
+
+### private extension
+- private extension 내부의 메소드에는 `private` 키워드를 붙이지 않는다.
+
+### self
+- self 키워드는 필요시에만 명시한다.
+  - self 참조가 필요할 때
+  - 로컬 변수와 이름이 겹칠 때
+
+### guard let
+- 조건문이 하나이고 else 문에서 간단한 return만 하는 경우
+```swift
+guard let value = value else { return 0 }
+```
+- 조건문이 하나이고 else 문이 길어지는 경우
+```swift
+guard let first = values.first else {
+  throw DiscombobulationError.arrayWasEmpty
+}
+```
+- 조건문이 2개 이상인 경우
+```swift
+guard let value = aValueReturnedByAVeryLongOptionalThing(),
+      let value2 = aDifferentValueReturnedByAVeryLongOptionalThing()
+else { 
+  doSomething() 
+}
+```
+
+### if else
+- 조건문이 한 줄일 때,
+```swift
+if let index = index(of: thing, in: lotsOfThings) {
+  // Found it.
+} else {
+  // Didn't find it.
+}
+```
+
+- 조건문이 두 줄 이상일 때,
+```swift
+if let index = index(of: thing, in: lotsOfThings),
+   condition2 {
+  // Found it.
+} else {
+  // Didn't find it.
+}
+```
