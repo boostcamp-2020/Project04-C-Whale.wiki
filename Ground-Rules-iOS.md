@@ -15,6 +15,7 @@
 
 ### method
 - return 앞에 한 줄은 띈다.
+  - 단, return 한 줄만 있는 메소드는 예외로 한다.
 - 중간에 공백은 의미있는 단위로 구분한다.
 ```swift
 func filterCompletedIfNeeded(for displayedTasks: [TaskListModels.DisplayedTask]) -> [TaskListModels.DisplayedTask] {
