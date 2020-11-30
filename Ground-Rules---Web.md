@@ -1,12 +1,21 @@
 
-### Web
+## Web
+### 공통
 - eslint : 국룰 airbnb
 - 변수명은 길어도 무방(Camel case)
-- 파일명이 의미가 두 개 이상 이어질 때, dash(`-`)로 구분
+- promise then X, async await O
 - 트러블슈팅 (디버깅 문서화)
     - 디버깅에 2시간 이상 걸릴시 문서화
-- promise then X, async await O
 - export시 먼저 변수 선언 후 export
-- class vs function
+- class vs function => function
+### BE
+- 파일명은 kebab-case로 관리
+- class vs function => function
 - arrow function
 - error 미들웨어로 처리 (custom)
+
+### FE
+- vue 파일은 PascalCase로 관리
+- 스크립트 파일은 kebab-case로 관리
+- vue script 객체 내부의 메소드 선언은 ES6의 축약 메소드를 사용
+- 기본 함수 선언은 arrow function을 사용
