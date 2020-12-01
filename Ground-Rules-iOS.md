@@ -46,6 +46,15 @@ guard let first = values.first else {
   throw DiscombobulationError.arrayWasEmpty
 }
 ```
+- 조건문이 하나지만 길어질 경우 내려쓸 수 있다.
+```swift
+guard let task = taskList.task(identifier: viewModel.id,
+                               postion: viewModel.position,
+                               parentPosition: viewModel.parentPosition)
+else {
+    return
+}
+```
 - 조건문이 2개 이상인 경우
 ```swift
 guard let value = aValueReturnedByAVeryLongOptionalThing(),
