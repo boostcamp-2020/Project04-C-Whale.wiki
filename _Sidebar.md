@@ -44,7 +44,7 @@
 
 - [Vue js 스터디](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Vue-js-%EC%8A%A4%ED%84%B0%EB%94%94)
 - [ESLint](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/vue-js-eslint-loader-autofix-%EC%84%A4%EC%A0%95)
-
+- [localStorage 에러](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/localStorage.getItem-%EC%97%90%EB%9F%AC)
 </details>
 <details>
     <summary>⚙️ Backend</summary>
