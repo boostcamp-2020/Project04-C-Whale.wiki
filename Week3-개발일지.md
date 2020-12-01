@@ -112,7 +112,7 @@ vuetify를 조금 더 공부해서 빠르게 개발하고싶다 !!!
 </details>
 
 <details>
-    <summary>2020-11-30</summary>
+    <summary>2020-12-01</summary>
 ### BackEnd Refactoring
 - 이미 contoller에 많은 기능이 구현된 후, 리팩토링을 진행하는데 조금 버거웠다.. 리팩토링을 진행하면서 테스트 코드의 중요성을 다시 느꼈다.
    - 잘 작성된 test code인 경우, 테스트를 돌리면서 어떤 부분을 수정해줘야하는지 쉽게 발견할 수 있었다.
