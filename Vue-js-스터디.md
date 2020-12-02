@@ -10,3 +10,9 @@ Vue js를 공부합시다!
 ### Reference
 * https://joshua1988.github.io/vue-camp/
 * https://learnvue.co/2020/01/12-vuejs-best-practices-for-pro-developers/
+
+## Trouble Shooting
+
+<detail>
+<summary>vue router</summary>
+</detail>
