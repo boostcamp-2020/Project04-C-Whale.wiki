@@ -159,3 +159,8 @@ vuetify를 조금 더 공부해서 빠르게 개발하고싶다 !!!
 3주 후에 웃을 날을 생각하면서 오늘도 내일도 불태운다 🔥 
 ```
 </details>
+
+<details>
+    <summary>2020-12-01</summary>
+
+</details>
