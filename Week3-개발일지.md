@@ -168,6 +168,7 @@ commit을 하나하나 해가면서, 정리하면서 해서 그렇다고 생각�
 
 <details>
     <summary>2020-12-01</summary>
+
 ### Router beforeRouteUpdate
 
 동일한 route에 params만 바뀌는 router 전환이 있을때 리렌더링이 안되는 문제가 있었다.
