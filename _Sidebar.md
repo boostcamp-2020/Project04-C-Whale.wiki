@@ -46,6 +46,7 @@
 - [ESLint](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/vue-js-eslint-loader-autofix-%EC%84%A4%EC%A0%95)
 - [localStorage 에러](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/localStorage.getItem-%EC%97%90%EB%9F%AC)
 - [vue Router](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/vue-Router)
+- [작업 상세 화면 router & modal 구현](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/%EC%9E%91%EC%97%85-%EC%83%81%EC%84%B8-%ED%99%94%EB%A9%B4-%EA%B5%AC%ED%98%84)
 
 </details>
 <details>
