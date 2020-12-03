@@ -167,7 +167,7 @@ commit을 하나하나 해가면서, 정리하면서 해서 그렇다고 생각�
 </details>
 
 <details>
-    <summary>2020-12-01</summary>
+    <summary>2020-12-02</summary>
 
 ### Router beforeRouteUpdate
 
