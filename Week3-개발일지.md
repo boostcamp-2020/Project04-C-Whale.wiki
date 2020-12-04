@@ -253,7 +253,7 @@ ManagedObject를 그냥 쓸지 아니면 변환해서 써야할지 사이에서 
 
 <details>
     <summary>2020-12-03</summary>
-
+---
 > 파인애플
 ```
 힘들다 이번주...
