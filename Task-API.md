@@ -38,15 +38,15 @@ GET /api/task
 ```
 
 **Response Description**
-```
+
 | Name   |    Type |     Description  |
 | :-------------  |:--------------|:--------------|
 | **tasks** |   **ARRAY** |  검색 결과 일치하는 task 배열 |
 | **id** |   **STRING** |  task UUID |
 | **title** |   **STRING** |  task title |
-```
 
-**Response**
+
+**Response Example**
 ```
 {
     tasks: [
