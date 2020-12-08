@@ -112,6 +112,17 @@ POST /api/task
 }
 ```
 
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 400 | Bad Request | projectId값이 올바르지 않습니다                | 프로젝트 ID가 String 타입이 아니거나 UUID4 값이 아닌 경우 발생합니다.                |
+|     |             | sectionId값이 올바르지 않습니다                | 섹션 ID가 String 타입이 아니거나 UUID4 값이 아닌 경우 발생합니다.                    |
+|     |             | title값이 올바르지 않습니다                    | 타이틀이 String 타입이 아니거나 빈 문자열인 경우 발생합니다.                         |
+|     |             | duedate는 오늘 날짜 이전으로 설정할 수 없습니다 | dueDate가 현재 시점보다 이전인 경우 혹은 요청이 잘못된 경우 발생합니다.               |
+|     |             | parentId값이 올바르지 않습니다                 | 하위 작업 생성 시, parentId 값이 String 타입이 아니거나 UUID4가 아닌 경우 발생합니다. |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
+
 ## Task Patch API
 **URL**
 ```
