@@ -40,7 +40,7 @@ pr을 날리고 보니 files changed가 .. 다른 팀원들이 보기 힘들지 
 </details>
 
 <details>
-    <summary>2020-12-07</summary>
+    <summary>2020-12-08</summary>
 
 
 >찐
