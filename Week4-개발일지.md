@@ -42,6 +42,27 @@ pr을 날리고 보니 files changed가 .. 다른 팀원들이 보기 힘들지 
 <details>
     <summary>2020-12-08</summary>
 
+# 2020-12-08
+
+#### express validator
+
+valiation 관련 모듈.
+
+DTO를 정의할 수 있으며 IsString, ValidateIf등의 annotation을 통해 DTO의 각 property마다 validation 체크를 해줄 수 있다.
+
+#### DTO
+
+Data Transfer Object. 
+
+request body와 같이 전송하는 리소스 데이터의 객체. 보통 Model의 Entity와 연동하며, validation check가 필요함.
+
+#### DAO
+
+Data Access Object.
+
+DB에 접근할때 사용하는 리소스 데이터의 객체. sequelize model 객체가 이에 해당함. sequelize 에러에 대한 핸들링을 DAO 단에서 해줘야 한다.
+
+
 
 >찐
 ```
@@ -54,5 +75,10 @@ eslint 설정도 바꿔주고, script도 손보고 미세한 에러들도... ㅠ
 이전에 써봤던 경험상 이거겠지 했던게 의미가 조금 달랐다.
 덕분에 많이 공부한다. 얼른 자야지!!!
 ```
-
+> 토니
+```
+하루종일 validation으로 회의하고 헤맸지만 DTO, DAO에 대해 알게 되었다.
+로딩 컴포넌트도 적용해봤는데 원하는대로 작동을 안하넴.
+하루종일 했더니 머리가 좀 지끈지끈🔥
+```
 </details>
