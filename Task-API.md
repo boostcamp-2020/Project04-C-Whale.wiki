@@ -1,6 +1,7 @@
 ### Task CRUD
 | Method | url                                      | description                       |
 | ------ | ----------------------------------------- | ------------------------------- |
+| GET    | /api/task | 전체 task 조회 |
 | GET    | /api/task/:taskId | task 개별 조회 |
 | POST    | /api/task | task 생성 |
 | PATCH   | /api/task/:taskId | task 수정 | 
@@ -30,7 +31,40 @@
 | DELETE | /api/task/:taskId/bookmark/:bookmarkId | bookmark 삭제 |
 
 
-## Task GET API
+## Task GET API (전체 작업)
+**URL**
+```
+GET /api/task
+```
+
+**Response Description**
+```
+| Name   |    Type |     Description  |
+| :-------------  |:--------------|:--------------|
+| **tasks** |   **ARRAY** |  검색 결과 일치하는 task 배열 |
+| **id** |   **STRING** |  task UUID |
+| **title** |   **STRING** |  task title |
+```
+
+**Response**
+```
+{
+    tasks: [
+        {
+            id : 'UUID',
+            title: '작업작업',
+        },
+    ]
+}
+```
+
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
+
+## Task GET API (작업 상세)
 **URL**
 ```
 GET /api/task/:taskId
@@ -51,7 +85,7 @@ GET /api/task/:taskId
 
 **Response Example**
 ```
-{
+task: {
     id : 1,
     title: '작업1',
     labels: [{id: 1, title: 'FE'},],
@@ -65,6 +99,15 @@ GET /api/task/:taskId
     childTasks: [{id: 2, title: ...},{}, ...],
 }
 ```
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 400 | Bad Request | id값이 올바르지 않습니다                | 작업 ID가 String 타입이 아니거나 UUID4 값이 아닌 경우 발생합니다.                |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 403 | Forbidden | Forbidden | 해당 유저의 작업이 아닌 경우 발생합니다. |
+| 404 | Not Found | 해당 작업이 존재하지 않습니다. | 존재하지 않는 작업 id인 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
+
 ## Task Post API
 
 URL
