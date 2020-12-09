@@ -421,7 +421,8 @@ Response
 **Failed Response**
 | Code           | Common Message  | Return Message |  Description  | 
 | :------------- | :-------------- | :------------- | :------------ |
-| 400 | Bad Request | content값이 올바르지 않습니다                | content 값이 String이 아니거나 빈 문자열인 경우 발생합니다. |
+| 400 | Bad Request | content값을(를) 입력해주세요.                | reqeust body에 content 값이 없는 경우 발생합니다.          |
+|     |             | content값이 올바르지 않습니다                | content 값이 String이 아니거나 빈 문자열인 경우 발생합니다. |
 |     |             | 불필요한 값이 포함되어 있습니다. => id        | 댓글 수정 시, id를 지정할 수 없습니다.                     |
 |     |             | 불필요한 값이 포함되어 있습니다. => taskId    | 댓글 수정 시, taskId를 지정할 수 없습니다.                 |
 | 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
