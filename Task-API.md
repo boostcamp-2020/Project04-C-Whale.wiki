@@ -331,7 +331,8 @@ Response
     [
         {
             id: 12qwro34-14isetuj-sreio42,
-            content: 'https://...'
+            content: 'https://...',
+            isImage: true
         }
     ]
 }
@@ -355,7 +356,8 @@ Request Description
 | Name          | Required        | Type       | Description |
 | :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
 | taskId    | **REQUIRED**    | **QUERY_STRING**   | 코멘트를 남길 task의 UUID |
-| content    | **REQUIRED**    | **STRING**   | 코멘트의 내용(평문 || URL || IMAGE_URL) |
+| content    | **REQUIRED**    | **STRING**   | 코멘트의 내용(평문 || IMAGE_URL) |
+| isImage    | **Optional**    | **BOOLEAN**   | image 판별 boolean |
 
 Request
 ```
@@ -397,12 +399,14 @@ Request Description
 | :------------ | :-------------- | :--------- | :----------------------------------------------------------- |
 | taskId    | **REQUIRED**    | **QUERY_STRING**   | 코멘트를 수정할 task의 UUID |
 | commentId    | **REQUIRED**    | **QUERY_STRING**   | 수정할 코멘트의 UUID |
-| content    | **REQUIRED**    | **STRING**   | 수정할 코멘트의 내용(평문 || URL || IMAGE_URL) |
+| content    | **REQUIRED**    | **STRING**   | 수정할 코멘트의 내용(평문 || IMAGE_URL) |
+| isImage | **REQUIRED** |**BOOLEAN** | 이미지인지 여부를 나타내는 boolean |
 
 Request
 ```
 {
-    'content': '코멘트 수정'
+    'content': '코멘트 수정',
+    'isImage': 'false'
 }
 
 Response Description
