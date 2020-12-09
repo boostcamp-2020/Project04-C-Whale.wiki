@@ -14,7 +14,7 @@
 | PUT  | /api/task/:taskId/alarm | 개별 task 알람 변경 |
 | DELETE  | /api/task/:taskId/alarm | 개별 task 알람 삭제 |
 
-### Comment CUD
+### Comment CRUD
 | Method | URL                                      | Description                       |
 | ------ | ----------------------------------------- | ------------------------------- |
 | GET | /api/task/:taskId/comment | task에 달린 모든 comment 조회 |
@@ -337,6 +337,14 @@ Response
 }
 ```
 
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 403 | Forbidden | Forbidden | 해당 유저의 작업이 아닌 경우 발생합니다. |
+| 404 | Not Found | 해당 작업이 존재하지 않습니다. | 존재하지 않는 작업 id인 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
+
 ## Task - Comment Post API
 URL
 ```
@@ -367,6 +375,16 @@ Response
     message: 'ok'
 }
 ```
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 400 | Bad Request | content값이 올바르지 않습니다                | content 값이 String이 아니거나 빈 문자열인 경우 발생합니다. |
+|     |             | 불필요한 값이 포함되어 있습니다. => id        | 댓글 생성 시, id를 지정할 수 없습니다.                     |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 403 | Forbidden | Forbidden | 해당 유저의 작업이 아닌 경우 발생합니다. |
+| 404 | Not Found | 해당 작업이 존재하지 않습니다. | 존재하지 않는 작업 id인 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
+
 
 ## Task - Comment PUT API
 URL
@@ -399,6 +417,18 @@ Response
     'message': 'ok'
 }
 ```
+
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 400 | Bad Request | content값이 올바르지 않습니다                | content 값이 String이 아니거나 빈 문자열인 경우 발생합니다. |
+|     |             | 불필요한 값이 포함되어 있습니다. => id        | 댓글 수정 시, id를 지정할 수 없습니다.                     |
+|     |             | 불필요한 값이 포함되어 있습니다. => taskId    | 댓글 수정 시, taskId를 지정할 수 없습니다.                 |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 403 | Forbidden | Forbidden | 해당 유저의 작업이 아니거나 댓글이 아닌 경우 발생합니다. |
+| 404 | Not Found | 해당 작업이 존재하지 않습니다. | 존재하지 않는 작업 id인 경우 발생합니다. |
+|     |           | 해당 댓글이 존재하지 않습니다. | 존재하지 않는 댓글 id인 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
 
 ## Task - Comment DELETE API
 URL
