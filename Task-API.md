@@ -165,6 +165,8 @@ POST /api/task
 |     |             | 불필요한 값이 포함되어 있습니다. => projectId   | 작업 생성 시, request body에 projectId를 지정할 수 없습니다.                       |
 |     |             | 불필요한 값이 포함되어 있습니다. => sectionId   | 작업 생성 시, request body에 sectionId를 지정할 수 없습니다.                       |
 | 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 403 | Forbidden | Forbidden | 해당 유저의 프로젝트가 아닌 경우 발생합니다. |
+|     |           |           | 해당 유저의 섹션이 아닌 경우 발생합니다. |
 | 404 |  Not Found  | 존재하지 않는 섹션입니다.                    | 존재하지 않는 섹션 id인 경우 발생합니다                    |
 |     |             | 존재하지 않는 프로젝트입니다.                | 존재하지 않는 프로젝트 id인 경우 발생합니다                |
 | 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
