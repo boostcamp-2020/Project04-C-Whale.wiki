@@ -423,8 +423,10 @@ Response
 | :------------- | :-------------- | :------------- | :------------ |
 | 400 | Bad Request | content값을(를) 입력해주세요.                | reqeust body에 content 값이 없는 경우 발생합니다.          |
 |     |             | content값이 올바르지 않습니다                | content 값이 String이 아니거나 빈 문자열인 경우 발생합니다. |
-|     |             | 불필요한 값이 포함되어 있습니다. => id        | 댓글 수정 시, id를 지정할 수 없습니다.                     |
-|     |             | 불필요한 값이 포함되어 있습니다. => taskId    | 댓글 수정 시, taskId를 지정할 수 없습니다.                 |
+|     |             | id값을(를) 입력해주세요.                     | reqeust body에 id 값이 없는 경우 발생합니다.               |
+|     |             | id값이 올바르지 않습니다                     | id가 String 타입이 아니거나 UUID4 값이 아닌 경우 발생합니다. |
+|     |             | taskId값을(를) 입력해주세요.                 | reqeust body에 taskId 값이 없는 경우 발생합니다.            |
+|     |             | taskId값이 올바르지 않습니다                 | taskId가 String 타입이 아니거나 UUID4 값이 아닌 경우 발생합니다. |
 | 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
 | 403 | Forbidden | Forbidden | 해당 유저의 작업이 아니거나 댓글이 아닌 경우 발생합니다. |
 | 404 | Not Found | 해당 작업이 존재하지 않습니다. | 존재하지 않는 작업 id인 경우 발생합니다. |
