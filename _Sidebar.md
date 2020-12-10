@@ -52,6 +52,7 @@
 - [vue Router](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/vue-Router)
 - [작업 상세 화면 router & modal 구현](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/%EC%9E%91%EC%97%85-%EC%83%81%EC%84%B8-%ED%99%94%EB%A9%B4-%EA%B5%AC%ED%98%84)
 - [loading 컴포넌트 구현](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/loading-component-%EA%B5%AC%ED%98%84)
+- [event 객체 관련](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/e.preventDefault()%EC%99%80-e.stopPropagation())
 </details>
 <details>
     <summary>⚙️ Backend</summary>
