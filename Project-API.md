@@ -39,6 +39,9 @@ Response
     {
         id: UUID,
         title: '프로젝트 이름',
+        color: '#111111',
+        isFavorite: true,
+        isList: true,
         taskCount: 3,
         defaultSectionId: UUID    
     }
@@ -127,8 +130,9 @@ Request
 ```
 {
     title : '프로젝트 이름',
-    isList: true,
-    isFavorite : true || false
+    isList: true || false,
+    color: '#111111',
+    isFavorite : true || false,
 }
 ```
 Response Description
@@ -144,6 +148,12 @@ Response
 }
 ```
 
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 400 | Bad Request | title값이 올바르지 않습니다                    | 타이틀이 String 타입이 아니거나 빈 문자열인 경우 발생합니다.                         |     |             | 불필요한 값이 포함되어 있습니다. => id          | 작업 생성 시, id를 지정할 수 없습니다. |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error | 서버에 문제가 생긴 경우 발생합니다. |
 
 ## Project Patch API
 URL
@@ -153,7 +163,10 @@ PATCH /api/project/:projectID
 Request Description
 | Name          | Required           | Type|  Description  | 
 | :------------- |:--------------|:------------|:------------|
-| title | **REQUIRED** |  **STRING** | 프로젝트 이름  |
+| title | **OPTIONAL** |  **STRING** | 프로젝트 이름  |
+| color | **OPTIONAL** |  **STRING** | 프로젝트 색상  |
+| isList | **OPTIONAL** |  **Boolean** | 프로젝트 목록형 여부  |
+| isFavorite | **OPTIONAL** |  **Boolean** | 프로젝트 즐겨찾기 여부  |
 
 Request
 ```
@@ -174,7 +187,17 @@ Response
     message: 'ok'
 }
 ```
-
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 400 | Bad Request | id값이 올바르지 않습니다                | 프로젝트 ID가 String 타입이 아니거나 UUID4 값이 아닌 경우 발생합니다.                      |
+|     |             | isList값이 올바르지 않습니다                   | isList이 Boolean 타입이 아닌 경우 발생합니다.                    |
+|     |             | color값이 올바르지 않습니다                    | color 값이 String 타입이 아니거나 hexa code가 아닌 경우 발생합니다.  |
+|     |             | isFavorite값이 올바르지 않습니다                   | isFavorite이 Boolean 타입이 아닌 경우 발생합니다.                    |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 403 | Forbidden | Forbidden | 해당 유저의 프로젝트가 아닌 경우 발생합니다. |
+| 404 | Not Found | 존재하지 않는 작업입니다. | 존재하지 않는 id인 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
 ## Project Put API
 URL
 ```
@@ -184,6 +207,7 @@ Request Description
 | Name          | Required           | Type|  Description  | 
 | :------------- |:--------------|:------------|:------------|
 | title | **REQUIRED** |  **STRING** | 프로젝트 이름  |
+| color | **OPTIONAL** |  **STRING** | 프로젝트 색상  |
 | isList  | **REQUIRED** | **BOOLEAN** | 목록뷰: true, 칸반뷰: false  |
 | isFavorite | **CONDITIONAL** (default=false) | **BOOLEAN** | 즐겨찾기에 추가 여부  |
 
@@ -192,6 +216,7 @@ Request
 {
     title : '프로젝트 이름',
     isList: false,
+    color: "#eeeeee"
     isFavorite : true || false
 }
 ```
@@ -209,6 +234,18 @@ Response
 }
 ```
 
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 400 | Bad Request | id값이 올바르지 않습니다                | 프로젝트 ID가 String 타입이 아니거나 UUID4 값이 아닌 경우 발생합니다.                      |
+|     |             | isList값이 올바르지 않습니다                   | isList이 Boolean 타입이 아닌 경우 발생합니다.                    |
+|     |             | color값이 올바르지 않습니다                    | color 값이 String 타입이 아니거나 hexa code가 아닌 경우 발생합니다.  |
+|     |             | isFavorite값이 올바르지 않습니다                   | isFavorite이 Boolean 타입이 아닌 경우 발생합니다.                    |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 403 | Forbidden | Forbidden | 해당 유저의 프로젝트가 아닌 경우 발생합니다. |
+| 404 | Not Found | 존재하지 않는 작업입니다. | 존재하지 않는 id인 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
+
 ## Project Delete API
 URL
 ```
@@ -220,6 +257,15 @@ Response
     message: 'ok'
 }
 ```
+
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 400 | Bad Request | id값이 올바르지 않습니다                | 프로젝트 ID가 String 타입이 아니거나 UUID4 값이 아닌 경우 발생합니다.                      |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 403 | Forbidden | Forbidden | 해당 유저의 프로젝트가 아닌 경우 발생합니다. |
+| 404 | Not Found | 존재하지 않는 작업입니다. | 존재하지 않는 id인 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
 
 ## Project - Section POST API
 URL
@@ -244,6 +290,15 @@ Response
     message: 'ok'
 }
 ```
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 400 | Bad Request | id값이 올바르지 않습니다                | projectId가 String 타입이 아니거나 UUID4 값이 아닌 경우 발생합니다. |
+|     |             | title값이 올바르지 않습니다                    | 타이틀이 String 타입이 아니거나 빈 문자열인 경우 발생합니다. 
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 403 | Forbidden | Forbidden | 해당 유저의 프로젝트가 아닌 경우 발생합니다. |
+| 404 | Not Found | 존재하지 않는 작업입니다. | 존재하지 않는 projectId인 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
 
 ## Project - Section PATCH API
 URL
@@ -268,6 +323,15 @@ Response
     message: 'ok'
 }
 ```
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 400 | Bad Request | id값이 올바르지 않습니다                | 프로젝트 ID가 String 타입이 아니거나 UUID4 값이 아닌 경우 발생합니다.                      |
+|     |             | title값이 올바르지 않습니다                    | 타이틀이 String 타입이 아니거나 빈 문자열인 경우 발생합니다. 
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 403 | Forbidden | Forbidden | 해당 유저의 프로젝트가 아닌 경우 발생합니다. |
+| 404 | Not Found | 존재하지 않는 작업입니다. | 존재하지 않는 id인 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
 
 ## Project - Section Position PATCH API
 URL
