@@ -2,7 +2,7 @@
 ### Project CRUD
 | Method | url                                      | description                       |
 | ------ | ----------------------------------------- | ------------------------------- |
-| GET    | api/project/info | project 전체 정보 조회 |
+| GET    | api/project | project 전체 정보 조회 |
 | GET    | api/project/:projectId | project 개별 조회 |
 | POST   | api/project | project 생성 | 
 | PATCH | api/project/:projectId | project 제목 수정 |
@@ -29,16 +29,18 @@ Response Description
 | :-------------  |:--------------|:--------------|
 | id |   **UUID** |  프로젝트 ID |
 | title |   **STRING** |  프로젝트 이름 |
-| taskCount |  **INT** |  하위 작업 개수 |
+| taskCount |  **INT** |  작업 개수(하위 작업 포함) |
+| defaultSectionId | **INT** | 첫번째 섹션 ID |
 
 
 Response
 ```
 [
     {
-        id : UUID,
+        id: UUID,
         title: '프로젝트 이름',
-        taskCount: 3    
+        taskCount: 3,
+        defaultSectionId: UUID    
     }
 ]
 ```
