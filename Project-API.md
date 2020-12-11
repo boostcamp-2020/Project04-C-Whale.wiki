@@ -45,6 +45,11 @@ Response
 ]
 ```
 
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
 
 
 ## Project GET API (프로젝트 개별 조회)
@@ -81,9 +86,6 @@ Response
                 {
                     id : 1,
                     title: '작업1',
-                    labels: [{id: 1, title: 'FE'},],
-                    priority: {id: 1, title: '우선순위1'},
-                    alarm: { ... },
                     dueDate: '2020-11-18',
                     createdAt: '2020-11-18T07:12:41.000Z',
                     updatedAt: '2020-11-18T07:12:41.000Z'
@@ -97,6 +99,11 @@ Response
 
 ```
 
+**Failed Response**
+| Code           | Common Message  | Return Message |  Description  | 
+| :------------- | :-------------- | :------------- | :------------ |
+| 401 | Unauthorized | Unauthorized | 유효한 토큰을 header에 포함하지 않은 경우 발생합니다. |
+| 500 | Internal Server Error | Internal Server Error |서버에 문제가 생긴 경우 발생합니다. |
 
 
 ## Project Post API
