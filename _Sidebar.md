@@ -63,6 +63,9 @@
     <summary>🍎 iOS</summary>
 
 - [Week 2](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Trouble-Shooting---iOS)
+- [프로젝트 구조 설계(VIP)](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84(VIP---Service---Storage))
+- [테스트 가능한 네트워크 레이어](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B0%80%EB%8A%A5%ED%95%9C-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%A0%88%EC%9D%B4%EC%96%B4)
+- [오프라인 모드](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/%EC%98%A8-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EB%AA%A8%EB%93%9C)
 </details>
 
 ---------------------------------------
