@@ -31,7 +31,7 @@
 - [Week 1](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [Week 2](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [Week 3](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-- [Week 4]()
+- [Week 4](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [Week 5](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 </details>
 <details>
