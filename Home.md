@@ -51,21 +51,3 @@
 | 5주차 | 월   | 화      | 수   | 목   | 금       |  토   |
 | 출석 |    |    |  ✅   |    |    |   ☑  |
 
-
-## 11월
-| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
-|-|-|-|-|-|-|-|
-|    | [16](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Daily-Scrum-week1) | [17](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Daily-Scrum-week1) | [18](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Daily-Scrum-week1) | [19](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Daily-Scrum-week1) | [20](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/Daily-Scrum-week1) | 21 |
-| 22 | [23]() | [24]() | [25]() | [26]() | [27]() | 28 |
-| 29 | [30]() |
-
-## 12월
-| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
-|-|-|-|-|-|-|-|
-|   |   | [1]() | [2]() | [3]() | [4]() | 5 |
-| 6 | [7]() | [8]() | [9]() | [10]() | [11]() | 12 |
-| 13 | [14]() | [15]() | [16]() | [17]() | [18]() | 19 |
-| 20 | [21]() |  |  |  |  |
-
----
-
