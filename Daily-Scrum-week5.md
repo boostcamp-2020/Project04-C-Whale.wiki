@@ -310,3 +310,75 @@
 - notion 추가 작업
 - ppt작성
 </details>
+
+<details>
+  <summary>2020-12-18</summary>
+
+### 성환
+#### 어제 한 일
+- AddTask 하위 컴포넌트 분리
+- ProjectFormModal 통합(update 와 add 분리되어 있었음)
+- LeftMenuProjectList 컴포넌트 분리 (LeftMenuFavoriteProjectList 와 LeftMenuProjectListContainer 에서 공통으로 사용)
+- component property 순서 통일
+- 완료작업 필터 문제 및 드래그앤 드랍 문제 해결
+
+#### 오늘 목표
+- 발표
+- 머지
+- 깃헙정리
+
+### J090 진영
+#### 어제 한 일
+- FE 에러처리
+- FE 리팩토링
+    - 에러 수정
+    - component script 순서 통일
+    - UI 수정
+    - NOTFOUND 처리
+
+#### 오늘 목표
+- 머지
+- 발표 준비
+- 깃헙 정리
+
+### J091 진영
+#### 어제 한 일
+- BE 에러 처리 (project, section 관련)
+- BE test case 추가
+- BE validation 추가 & 개선
+- BE 리팩토링
+    - 최대한 순수 함수로 구현하기
+    - ES 최신 문법 적용
+    - 버그 잡기
+
+#### 오늘 목표
+- child task test case 추가 & 비즈니스 로직 에러처리 & validation
+- 깃헙 정리
+- 발표 준비
+
+
+### S061 철웅
+#### 어제 한 일
+- 발표자료 제출
+- 테스트 코드 작성
+
+#### 오늘 목표
+- 코드 마무리, 머지
+- 발표 준비, 레포, 위키정리
+
+
+### S038 상윤
+#### 어제 한일
+- Drag Drop 부분 Drag Interactor로 이동
+- 코드 정리
+- notion 추가 작업
+- ppt작성
+
+#### 오늘 목표
+- 코드정리
+- 앱 꾸미기
+- git 정리
+- 데모 및 피어세션 등
+
+
+</details>
