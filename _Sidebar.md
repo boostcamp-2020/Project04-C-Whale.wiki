@@ -90,8 +90,8 @@
 [📄 API Documents](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/API-Documents)
 
 <details>
-
     <summary>🕹 기술 공유</summary>
+
 - [무중단 CI&CD](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-CI-&-CD-(Jenkins-&-Nginx-&-Docker))
 - [TDD](https://github.com/boostcamp-2020/Project04-C-Whale/wiki/TDD(Test-Driven-Development))
 </details>
