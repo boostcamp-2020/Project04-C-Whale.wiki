@@ -2,7 +2,7 @@
 
 API 요청 후 결과에 대한 확인, 사용자의 UX에 도움을 주는 알림 창을 구현하기 위해 공통 컴포넌트로 Alert 컴포넌트를 구현했습니다. 브라우저에서 제공하는 alert 기능은 클릭을 해야 사라지는 불편함, 서비스 UI와 맞지 않는다는 판단에 화면 중앙 하단에 생성되었다가 3초 뒤에 자동으로 사라지는 Custom Alert을 구현했습니다.
 
-![Alert](C:\Users\pjy20\Desktop\Alert.gif)
+![Alert2](https://user-images.githubusercontent.com/26531678/102707877-1fe3d880-42e2-11eb-944a-475ef84d21a4.gif)
 
 ### 템플릿
 
@@ -10,7 +10,7 @@ vuetify의 ``v-alert``를 활용하여 스타일링을 진행했습니다.
 
 ``type``, ``color``, ``text``와 같은 props로 커스텀한 alert를 생성할 수 있습니다.  ``type``은 아래와 같이 success, info, warning, error 의 네가지 속성을 가집니다. vuetify theme을 커스터마이징하여 각 ``type``의 color를 바꿔줄 수 있습니다.
 
-![image-20201220145808778](C:\Users\pjy20\AppData\Roaming\Typora\typora-user-images\image-20201220145808778.png) 
+![image-20201220145808778](https://user-images.githubusercontent.com/26531678/102707916-72bd9000-42e2-11eb-90c1-2f54c1a2261e.png)
 
 실제 구현한 템플릿 코드는 다음과 같습니다. store에서 alert에 대한 상태값을 가져온 뒤 관련된 props에 할당해줍니다.
 
